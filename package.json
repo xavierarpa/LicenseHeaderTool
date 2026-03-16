@@ -1,0 +1,28 @@
+{
+  "name": "com.xavierarpa.licenseheadertool",
+  "displayName": "License Header Tool",
+  "version": "1.0.0",
+  "author": "Xavier Arpa",
+  "unity": "2020.3",
+  "documentation": "README.md",
+  "description": "Unity Editor tool for managing license headers in C# scripts. Scan folders, choose from 14+ open-source licenses, preview headers, and apply or replace them in batch.",
+  "keywords": [
+    "license",
+    "header",
+    "copyright",
+    "editor",
+    "tool"
+  ],
+  "dependencies": {},
+  "samples": [],
+  "license": "MIT",
+  "category": "Tools",
+  "repository": {
+    "url": "https://github.com/xavierarpa/LicenseHeaderTool.git",
+    "type": "git"
+  },
+  "bugs": {
+    "url": "https://github.com/xavierarpa/LicenseHeaderTool/issues"
+  },
+  "homepage": "https://github.com/xavierarpa/LicenseHeaderTool#readme"
+}
