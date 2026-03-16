@@ -8,6 +8,7 @@ Unity Editor tool for managing license headers in C# scripts.
 ## Features
 
 - **14 open-source licenses** — MIT, Apache 2.0, GPL v3/v2, LGPL v3/v2.1, AGPL v3, BSD 2/3-Clause, Boost 1.0, CC0 1.0, EPL 2.0, MPL 2.0, Unlicense
+- **Proprietary options** — All Rights Reserved and Proprietary & Confidential for private/internal code
 - **License details** — permissions, conditions, and limitations displayed like [choosealicense.com](https://choosealicense.com)
 - **Live preview** — see the exact header that will be inserted
 - **Smart detection** — recognizes existing license headers in block comments
@@ -47,6 +48,8 @@ Copy the folder into your project's `Assets/` or `Packages/` directory.
 
 | License | Type |
 |---------|------|
+| All Rights Reserved | Proprietary |
+| Proprietary & Confidential | Proprietary |
 | MIT License | Permissive |
 | Apache License 2.0 | Permissive |
 | BSD 2-Clause "Simplified" | Permissive |
