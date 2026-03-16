@@ -7,7 +7,8 @@ All notable changes to this package will be documented in this file.
 ### Added
 - **EditorWindow** accessible via `Tools > License Header Tool`
 - **14 open-source licenses** — MIT, Apache 2.0, GPL v3, GPL v2, LGPL v3, LGPL v2.1, AGPL v3, BSD 2-Clause, BSD 3-Clause, Boost Software 1.0, Creative Commons Zero v1.0, Eclipse Public License 2.0, Mozilla Public License 2.0, The Unlicense
-- **"No License" option** — explicitly marks all rights reserved
+- **2 proprietary options** — "All Rights Reserved" (simple copyright) and "Proprietary & Confidential" (strict NDA-style) for private/internal code
+- **"No License" option** — does not generate any header
 - **License details panel** — shows permissions, conditions, and limitations for each license (similar to choosealicense.com)
 - **Live header preview** — real-time preview with your name and year
 - **Folder scanning** — recursively finds all `.cs` files and reports how many have/don't have a license header
